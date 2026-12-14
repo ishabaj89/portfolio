@@ -8,7 +8,8 @@ import Contact from "./pages/Contact";
 
 function App() {
   return (
-    <BrowserRouter>
+    // basename makes routes work under /portfolio/ on GitHub Pages
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="app">
         <Navbar />
 

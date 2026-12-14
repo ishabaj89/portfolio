@@ -26,7 +26,7 @@ function Home() {
 
         <div className="profile-image-container">
           <img
-            src="/profile.png"
+            src={`${import.meta.env.BASE_URL}profile.png`}
             alt="Isha Bajaj - Frontend Developer"
             className="profile-image"
           />
