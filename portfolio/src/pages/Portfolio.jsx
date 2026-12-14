@@ -5,7 +5,7 @@ import ProjectCard from "../Components/ProjectCard";
 const projects = [
   {
     name: "Tattoo Website",
-    screenshot: "/tattoo.png",
+    screenshot: `${import.meta.env.BASE_URL}tattoo.png`,
     github: "https://github.com/ishabaj89/group2-tattoo.git",
     tech: ["HTML", "CSS", "JavaScript"],
     description: "A responsive tattoo studio website.",
@@ -15,7 +15,7 @@ const projects = [
   },
   {
     name: "Genesis Portfolio",
-    screenshot: "/genesis.png",
+    screenshot: `${import.meta.env.BASE_URL}genesis.png`,
     github: "https://github.com/ishabaj89/Genesis-Portfolio.git",
     tech: ["HTML", "CSS", "Sass"],
     description: "A personal portfolio website.",
@@ -25,7 +25,7 @@ const projects = [
   },
   {
     name: "Book Tracker",
-    screenshot: "/booktracker.png",
+    screenshot: `${import.meta.env.BASE_URL}booktracker.png`,
     github: "https://github.com/ishabaj89/booktracker.git",
     tech: ["HTML", "CSS", "JavaScript"],
     description: "A web application to track books and manage a personal reading list.",
